@@ -349,7 +349,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_FET:Q_NMOS_DGS"
+		(symbol "Transistor_FET:Q_NMOS_GDS"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -370,7 +370,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "Q_NMOS_DGS"
+			(property "Value" "Q_NMOS_GDS"
 				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -403,7 +403,7 @@
 					)
 				)
 			)
-			(property "Description" "N-MOSFET transistor, drain/gate/source"
+			(property "Description" "N-MOSFET transistor, gate/drain/source"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -425,7 +425,7 @@
 					)
 				)
 			)
-			(symbol "Q_NMOS_DGS_0_1"
+			(symbol "Q_NMOS_GDS_0_1"
 				(polyline
 					(pts
 						(xy 0.254 1.905) (xy 0.254 -1.905)
@@ -592,11 +592,11 @@
 					)
 				)
 			)
-			(symbol "Q_NMOS_DGS_1_1"
-				(pin passive line
-					(at 2.54 5.08 270)
+			(symbol "Q_NMOS_GDS_1_1"
+				(pin input line
+					(at -5.08 0 0)
 					(length 2.54)
-					(name "D"
+					(name "G"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -611,10 +611,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -5.08 0 0)
+				(pin passive line
+					(at 2.54 5.08 270)
 					(length 2.54)
-					(name "G"
+					(name "D"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2574,6 +2574,30 @@
 		)
 		(uuid "ee5dd921-0e13-4cd7-b3d5-407473688e8d")
 	)
+	(global_label "DR1H"
+		(shape input)
+		(at 101.6 34.29 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "016e6aac-5e76-421e-9ac9-00581caf3179")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.6 26.2248 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "BB_Vout"
 		(shape input)
 		(at 158.75 66.04 0)
@@ -2622,9 +2646,9 @@
 			)
 		)
 	)
-	(global_label "DR1L"
+	(global_label "BBSource"
 		(shape input)
-		(at 144.78 31.75 90)
+		(at 133.35 35.56 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2632,9 +2656,9 @@
 			)
 			(justify left)
 		)
-		(uuid "4971bdcc-994f-4aff-b799-291219be3911")
+		(uuid "86510fe8-c91d-40fc-aec8-1cbf0a07ac46")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 144.78 23.9872 90)
+			(at 145.3461 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2646,19 +2670,19 @@
 			)
 		)
 	)
-	(global_label "DR1H"
+	(global_label "BBSource"
 		(shape input)
-		(at 118.11 31.75 90)
+		(at 96.52 41.91 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "6bc8a6d9-7990-43a5-b329-3fdc3db4c942")
+		(uuid "94958a5e-f698-41b9-b111-c67a1048be22")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 118.11 23.6848 90)
+			(at 84.5239 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2666,7 +2690,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -2691,6 +2715,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "DR1L"
+		(shape input)
+		(at 128.27 27.94 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a22574c2-8ff8-4ee5-8944-2ec1261e978a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 128.27 20.1772 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -2739,30 +2787,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "BBSource"
-		(shape input)
-		(at 118.11 41.91 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ae35b00f-4eab-44fc-a7fd-9b3841e230ca")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 130.1061 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -2835,30 +2859,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "BBSource"
-		(shape input)
-		(at 152.4 36.83 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f3c862a3-8a23-4093-92af-7408fec4c430")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 164.3961 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -3109,9 +3109,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:Q_NMOS_DGS")
-		(at 147.32 36.83 0)
-		(mirror y)
+		(lib_id "Transistor_FET:Q_NMOS_GDS")
+		(at 128.27 33.02 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3119,9 +3118,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "18f3281c-8260-48cc-a465-59c767424654")
-		(property "Reference" "Q7"
-			(at 138.43 36.83 90)
+		(fields_autoplaced yes)
+		(uuid "1e080c9a-abd7-41d4-a7c9-84f7eaf81a23")
+		(property "Reference" "Q4"
+			(at 128.27 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3131,7 +3131,7 @@
 			)
 		)
 		(property "Value" "IPD90N04S4L04"
-			(at 140.97 36.83 90)
+			(at 128.27 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3141,7 +3141,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
-			(at 142.24 34.29 0)
+			(at 130.81 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3152,7 +3152,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 36.83 0)
+			(at 128.27 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3162,8 +3162,8 @@
 				)
 			)
 		)
-		(property "Description" "N-MOSFET transistor, drain/gate/source"
-			(at 147.32 36.83 0)
+		(property "Description" "N-MOSFET transistor, gate/drain/source"
+			(at 128.27 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3172,20 +3172,20 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "1"
-			(uuid "fd576679-36bc-4e34-9f66-d65c43b07887")
 		)
 		(pin "2"
-			(uuid "5da8d07b-1cad-43b0-9c6b-287aad2daadb")
+			(uuid "e4171adf-87b0-4d95-be62-4170c9b695d2")
+		)
+		(pin "1"
+			(uuid "4564d7ee-31cf-4442-b752-4e59b271ec9b")
 		)
 		(pin "3"
-			(uuid "ca523b1f-db22-4394-ae2c-d0d537be22ad")
+			(uuid "fd552db6-3eee-4014-bb15-83f76de67d55")
 		)
 		(instances
 			(project "USBC-2026"
 				(path "/0c056c42-d02c-4bee-adc4-fcbb18375f33/52f22f47-37b6-4643-9b98-056227df3b6a"
-					(reference "Q7")
+					(reference "Q4")
 					(unit 1)
 				)
 			)
@@ -3581,84 +3581,6 @@
 			(project "USBC-2026"
 				(path "/0c056c42-d02c-4bee-adc4-fcbb18375f33/52f22f47-37b6-4643-9b98-056227df3b6a"
 					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 144.78 41.91 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "411560b8-fe53-463b-a19e-0dce2186c7a8")
-		(property "Reference" "#PWR032"
-			(at 144.78 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 144.78 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 144.78 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 144.78 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 144.78 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c996dd3b-8862-4a98-81df-7a840afb6e53")
-		)
-		(instances
-			(project "USBC-2026"
-				(path "/0c056c42-d02c-4bee-adc4-fcbb18375f33/52f22f47-37b6-4643-9b98-056227df3b6a"
-					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -4291,6 +4213,89 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:Q_NMOS_GDS")
+		(at 101.6 39.37 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6a608f10-c627-4194-b286-46b5f6344677")
+		(property "Reference" "Q3"
+			(at 101.6 45.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IPD90N04S4L04"
+			(at 101.6 48.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
+			(at 104.14 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "N-MOSFET transistor, gate/drain/source"
+			(at 101.6 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3c11928a-f608-4e6b-8ce0-56585b7192a8")
+		)
+		(pin "1"
+			(uuid "61d13fcb-3ed1-409b-b0eb-955cb7d10803")
+		)
+		(pin "3"
+			(uuid "56d6dcbc-3520-4066-9748-ddd479afa440")
+		)
+		(instances
+			(project "USBC-2026"
+				(path "/0c056c42-d02c-4bee-adc4-fcbb18375f33/52f22f47-37b6-4643-9b98-056227df3b6a"
+					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 111.76 129.54 90)
 		(unit 1)
@@ -4531,8 +4536,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+12V")
-		(at 125.73 36.83 270)
+		(lib_id "power:GND")
+		(at 123.19 35.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4541,9 +4546,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "8a414a18-b75e-4985-a46f-0778a7803cac")
-		(property "Reference" "#PWR025"
-			(at 121.92 36.83 0)
+		(uuid "9edfb6b3-403b-4abf-9045-39ab45d7b197")
+		(property "Reference" "#PWR057"
+			(at 123.19 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4553,19 +4558,18 @@
 				)
 			)
 		)
-		(property "Value" "+12V"
-			(at 129.54 36.8299 90)
+		(property "Value" "GND"
+			(at 123.19 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 125.73 36.83 0)
+			(at 123.19 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4576,7 +4580,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 36.83 0)
+			(at 123.19 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4586,8 +4590,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 125.73 36.83 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 123.19 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4598,12 +4602,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "b261a2a4-4449-4491-9827-517a7182ef16")
+			(uuid "e996ecf1-16b8-4be4-8f27-a8a2db32a793")
 		)
 		(instances
 			(project "USBC-2026"
 				(path "/0c056c42-d02c-4bee-adc4-fcbb18375f33/52f22f47-37b6-4643-9b98-056227df3b6a"
-					(reference "#PWR025")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -5088,9 +5092,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:Q_NMOS_DGS")
-		(at 120.65 36.83 0)
-		(mirror y)
+		(lib_id "power:+12V")
+		(at 106.68 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5098,9 +5101,11 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ba61b90b-ef44-4f57-bc68-eda2d0aba544")
-		(property "Reference" "Q8"
-			(at 111.76 36.83 90)
+		(fields_autoplaced yes)
+		(uuid "b54159c4-15e5-4315-894a-6b4d274ed0bf")
+		(property "Reference" "#PWR056"
+			(at 106.68 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5109,8 +5114,8 @@
 				)
 			)
 		)
-		(property "Value" "IPD90N04S4L04"
-			(at 114.3 36.83 90)
+		(property "Value" "+12V"
+			(at 106.68 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5119,8 +5124,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
-			(at 115.57 34.29 0)
+		(property "Footprint" ""
+			(at 106.68 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5131,7 +5136,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 36.83 0)
+			(at 106.68 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5141,8 +5146,8 @@
 				)
 			)
 		)
-		(property "Description" "N-MOSFET transistor, drain/gate/source"
-			(at 120.65 36.83 0)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 106.68 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5153,18 +5158,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "48461f3f-8dec-48fe-bc66-60c22148a69c")
-		)
-		(pin "2"
-			(uuid "1da056f9-0ab9-47d8-a92b-ed8efd6ad5f3")
-		)
-		(pin "3"
-			(uuid "d2585ad4-85de-4250-a11d-9061246f49a5")
+			(uuid "2924657a-293a-431c-9b03-88f0cf6b3296")
 		)
 		(instances
 			(project "USBC-2026"
 				(path "/0c056c42-d02c-4bee-adc4-fcbb18375f33/52f22f47-37b6-4643-9b98-056227df3b6a"
-					(reference "Q8")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
