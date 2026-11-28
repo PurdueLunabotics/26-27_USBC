@@ -7104,6 +7104,17 @@
 				)
 			)
 		)
+		(property "MPN" "RCS04022K20FKED"
+			(at 180.34 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c5ef69bf-fa8b-44e9-b09d-ca8108394705")
 		)
@@ -7176,6 +7187,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 27.94 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C1608X5R1V475M080AC"
 			(at 27.94 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -7285,7 +7307,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -7891,6 +7913,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL05B103KB5NNNC"
+			(at 41.91 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0cd12b4f-0116-4986-96b5-563542679b53")
 		)
@@ -8129,6 +8162,17 @@
 				)
 			)
 		)
+		(property "MPN" "BM04B-SRSS-TB"
+			(at 39.37 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dd530af4-5901-46ff-ac26-91a0fa21f71e")
 		)
@@ -8207,6 +8251,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 143.51 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GMC10X5R106M35NT"
 			(at 143.51 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -8940,6 +8995,17 @@
 				)
 			)
 		)
+		(property "MPN" "GMC10X5R106M35NT"
+			(at 153.67 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a1dfd093-ec4c-4346-b7aa-03784bc67c7f")
 		)
@@ -9100,6 +9166,17 @@
 				)
 			)
 		)
+		(property "MPN" "860010674014"
+			(at 176.53 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "302261b4-3c42-43ea-8121-69594a1603c7")
 		)
@@ -9182,6 +9259,17 @@
 				)
 			)
 		)
+		(property "MPN" "RCS040210K0FKED"
+			(at 190.5 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d626a61d-7ecd-4b08-ac4a-cb0285023cc3")
 		)
@@ -9254,6 +9342,17 @@
 			)
 		)
 		(property "Description" "N-MOSFET transistor, gate/drain/source"
+			(at 68.58 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "IPD90N04S4L04"
 			(at 68.58 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -9581,6 +9680,17 @@
 				)
 			)
 		)
+		(property "MPN" "RCS04022K20FKED"
+			(at 180.34 95.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8a90aaa5-6875-4863-8242-16b3bdd477e2")
 		)
@@ -9758,7 +9868,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -9898,6 +10008,17 @@
 				)
 			)
 		)
+		(property "MPN" "GMC10X5R106M35NT"
+			(at 163.83 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "87ca1b3a-7478-4c01-a2eb-3ecf63a74159")
 		)
@@ -9970,6 +10091,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 35.56 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B103KB5NNNC"
 			(at 35.56 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -10079,7 +10211,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -10704,7 +10836,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -10844,6 +10976,17 @@
 				)
 			)
 		)
+		(property "MPN" "IPD90N04S4L04"
+			(at 106.68 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2c2e66bf-af0c-48ca-aba2-a697ad4496cf")
 		)
@@ -10919,6 +11062,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 215.9 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM1555C1H331JA01D"
 			(at 215.9 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -11011,6 +11165,17 @@
 				)
 			)
 		)
+		(property "MPN" "GMK325BJ226MM-P"
+			(at 125.73 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7bf78f40-663d-42b5-9d0a-88f94b20ea04")
 		)
@@ -11082,6 +11247,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 30.48 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GMC10X5R106M35NT"
+			(at 30.48 77.47 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11171,6 +11347,17 @@
 				)
 			)
 		)
+		(property "MPN" "GMC10X5R106M35NT"
+			(at 31.75 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3b8ac3ed-5ea3-45aa-8f4f-1129b44ae203")
 		)
@@ -11208,7 +11395,7 @@
 				)
 			)
 		)
-		(property "Value" "AT24C512C-SHM-B"
+		(property "Value" "AT24C512C-SSHM-B"
 			(at 57.15 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11230,7 +11417,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "AT24C512C-SHM-B"
+		(property "Datasheet" "AT24C512C-SSHM-B"
 			(at 29.21 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -11243,6 +11430,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 29.21 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AT24C512C-SSHM-B"
 			(at 29.21 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -11353,6 +11551,17 @@
 				)
 			)
 		)
+		(property "MPN" "2604-1102"
+			(at 234.95 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ae224f95-83b7-4eb7-8877-76302bdb5456")
 		)
@@ -11441,6 +11650,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL05B103KB5NNNC"
+			(at 54.61 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "315374ff-fe14-41e9-af9f-372f0c9b9cf8")
 		)
@@ -11513,6 +11733,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 48.26 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B103KB5NNNC"
 			(at 48.26 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -11663,6 +11894,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "MPN" "TS1117BCW33_RPG"
+			(at 53.34 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "3"
@@ -11822,6 +12064,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 203.2 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM1555C1H331JA01D"
 			(at 203.2 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -12068,6 +12321,17 @@
 				)
 			)
 		)
+		(property "MPN" "GMC10X5R106M35NT"
+			(at 105.41 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ea7ae444-938f-42ae-bbc5-4097d1934ec7")
 		)
@@ -12210,6 +12474,17 @@
 				(justify left top)
 			)
 		)
+		(property "MPN" "TS1117BCW50_RPG"
+			(at 53.34 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "714b8f04-2486-45af-bbf8-b8089f1cf45b")
 		)
@@ -12288,6 +12563,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 113.03 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GMK325BJ226MM-P"
 			(at 113.03 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -12594,6 +12880,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "MPN" "TPS25752ASRSMR"
+			(at 144.78 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "31"
@@ -13239,6 +13536,17 @@
 				)
 			)
 		)
+		(property "MPN" "GMK325BJ226MM-P"
+			(at 119.38 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ca985e3c-9308-4614-9e63-757eca6c767c")
 		)
@@ -13475,6 +13783,17 @@
 				)
 			)
 		)
+		(property "MPN" "GMC10X5R106M35NT"
+			(at 105.41 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2bc7cd9f-b5f4-41c9-b238-cdd94a3dc45b")
 		)
@@ -13574,7 +13893,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -13653,7 +13972,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)

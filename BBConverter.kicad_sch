@@ -2929,6 +2929,17 @@
 				)
 			)
 		)
+		(property "MPN" "RCS040220K0FKED"
+			(at 166.37 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d5d9419d-938d-4782-bf76-b5aa56b72d1d")
 		)
@@ -3001,6 +3012,17 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
+			(at 161.29 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RCS040220K0FKED"
 			(at 161.29 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3093,6 +3115,17 @@
 				)
 			)
 		)
+		(property "MPN" "GMC10X5R106M35NT"
+			(at 57.15 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e3c0947a-05e4-4ceb-845a-1041dc1b810e")
 		)
@@ -3164,6 +3197,17 @@
 		)
 		(property "Description" "N-MOSFET transistor, gate/drain/source"
 			(at 128.27 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "IPD90N04S4L04"
+			(at 128.27 33.02 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3492,6 +3536,17 @@
 				)
 			)
 		)
+		(property "MPN" "GMC10X5R106M35NT"
+			(at 72.39 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ce6e4b08-b4ca-4669-9090-74e2ca1cc019")
 		)
@@ -3643,6 +3698,17 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
+			(at 195.58 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RCS0402200KFKED"
 			(at 195.58 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3875,6 +3941,17 @@
 				(justify left top)
 			)
 		)
+		(property "MPN" "IHLP5050EZER4R7M5A"
+			(at 186.69 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "885333e0-66ff-4145-bb08-7205cc8e3716")
 		)
@@ -3946,6 +4023,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 111.76 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GMK325BJ226MM-P"
+			(at 111.76 137.16 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4035,6 +4123,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL05B103KB5NNNC"
+			(at 91.44 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7000731f-c984-4c0c-ab1d-4ee0a6d05a89")
 		)
@@ -4106,6 +4205,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 111.76 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GMK325BJ226MM-P"
+			(at 111.76 120.65 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4197,6 +4307,17 @@
 				)
 			)
 		)
+		(property "MPN" "MFSA0603R0100FSM"
+			(at 107.95 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d66c8558-e95e-450d-8595-1ce4eee5d15d")
 		)
@@ -4268,6 +4389,17 @@
 		)
 		(property "Description" "N-MOSFET transistor, gate/drain/source"
 			(at 101.6 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "IPD90N04S4L04"
+			(at 101.6 39.37 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4360,6 +4492,17 @@
 				)
 			)
 		)
+		(property "MPN" "GMK325BJ226MM-P"
+			(at 111.76 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a29da34d-c0fe-4af9-9f3b-527ef882a95f")
 		)
@@ -4432,6 +4575,17 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
+			(at 173.99 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RCS0402100KFKED"
 			(at 173.99 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4756,6 +4910,17 @@
 				)
 			)
 		)
+		(property "MPN" "GMK325BJ226MM-P"
+			(at 111.76 113.03 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9082874b-0f54-4310-9c98-3371910bbde6")
 		)
@@ -4827,6 +4992,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 177.8 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM155R71H104KE02J"
+			(at 177.8 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4996,6 +5172,17 @@
 				)
 			)
 		)
+		(property "MPN" "GMC10X5R106M35NT"
+			(at 63.5 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c69fa379-fc37-4ec1-85ad-762ecc85370e")
 		)
@@ -5067,6 +5254,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 172.72 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GMC10X5R106M35NT"
+			(at 172.72 83.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5314,6 +5512,17 @@
 				)
 			)
 		)
+		(property "MPN" "GJM1555C1H2R7WB01D"
+			(at 186.69 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "84d8b8d6-15af-471d-90d8-d2287a5b489c")
 		)
@@ -5396,6 +5605,17 @@
 				)
 			)
 		)
+		(property "MPN" "GMC10X5R106M35NT"
+			(at 80.01 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ce2ae272-14c7-41db-8590-582d2900a821")
 		)
@@ -5467,6 +5687,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 163.83 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM155R71H104KE02J"
+			(at 163.83 81.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5636,6 +5867,17 @@
 				)
 			)
 		)
+		(property "MPN" "TPS55288RPMR"
+			(at 118.11 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "25"
 			(uuid "b5795606-8897-41b1-a49f-e2c7199bf4ec")
 		)
@@ -5788,6 +6030,17 @@
 				)
 			)
 		)
+		(property "MPN" "RCS040249K9FKED"
+			(at 104.14 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "99170107-3d58-4fc5-addf-b35239fa9a92")
 		)
@@ -5905,7 +6158,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10n"
+		(property "Value" "0.01u"
 			(at 199.39 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5939,6 +6192,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 195.58 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B103KB5NNNC"
 			(at 195.58 97.79 0)
 			(hide yes)
 			(show_name no)
