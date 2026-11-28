@@ -15972,6 +15972,15 @@
 		(uuid "e17db2f7-8e68-44eb-881c-36f3abae1645")
 	)
 	(via
+		(at 118.6 115.3)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "Vbus")
+		(uuid "04f4c063-b208-468a-be7c-29f385486d1e")
+	)
+	(via
 		(at 116.05 114.1)
 		(size 0.6)
 		(drill 0.3)
@@ -16015,6 +16024,15 @@
 		(free yes)
 		(net "Vbus")
 		(uuid "236effa6-cd71-43c6-a415-f7e39ce098e8")
+	)
+	(via
+		(at 119.25 115.3)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "Vbus")
+		(uuid "2708a2f9-26e7-4c5d-96a5-3d5c83a7362f")
 	)
 	(via
 		(at 135.568 116.479)
@@ -16248,6 +16266,15 @@
 		(free yes)
 		(net "Vbus")
 		(uuid "cfdfb2be-6520-4de5-b40b-f41530160bd3")
+	)
+	(via
+		(at 118 115.55)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "Vbus")
+		(uuid "e322c02f-035b-484e-9a09-2e0a755daa41")
 	)
 	(via
 		(at 118.421 120.597)
