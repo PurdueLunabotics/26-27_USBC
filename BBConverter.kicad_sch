@@ -2929,7 +2929,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RCS060320K0FKEA"
 			(at 166.37 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -3022,7 +3022,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RCS060320K0FKEA"
 			(at 161.29 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3708,7 +3708,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RCS0603200KFKEA"
 			(at 195.58 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -4123,7 +4123,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CC0603KRX7R9BB103"
 			(at 91.44 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -4585,7 +4585,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RCS0603100KFKEA"
 			(at 173.99 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5001,7 +5001,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 177.8 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -5512,7 +5512,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "GRM1885C1H2R7CA01D"
 			(at 186.69 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5696,7 +5696,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 163.83 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -6030,7 +6030,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RCS060349K9FKEA"
 			(at 104.14 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -6202,7 +6202,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CC0603KRX7R9BB103"
 			(at 195.58 97.79 0)
 			(hide yes)
 			(show_name no)
