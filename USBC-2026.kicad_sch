@@ -7282,7 +7282,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 180.594 103.124 90)
 			(hide yes)
 			(show_name no)
@@ -7315,7 +7315,7 @@
 				)
 			)
 		)
-		(property "MPN" "RCS04022K20FKED"
+		(property "MPN" ""
 			(at 180.34 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -8091,7 +8091,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 40.9448 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -8124,7 +8124,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B103KB5NNNC"
+		(property "MPN" ""
 			(at 41.91 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9436,7 +9436,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 189.484 78.486 90)
 			(hide yes)
 			(show_name no)
@@ -9469,7 +9469,7 @@
 				)
 			)
 		)
-		(property "MPN" "RCS040210K0FKED"
+		(property "MPN" ""
 			(at 190.5 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -9857,7 +9857,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 180.594 94.234 90)
 			(hide yes)
 			(show_name no)
@@ -9890,7 +9890,7 @@
 				)
 			)
 		)
-		(property "MPN" "RCS04022K20FKED"
+		(property "MPN" ""
 			(at 180.34 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -10278,7 +10278,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 34.5948 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -10311,7 +10311,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B103KB5NNNC"
+		(property "MPN" ""
 			(at 35.56 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -11422,7 +11422,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 216.8652 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -11455,7 +11455,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM1555C1H331JA01D"
+		(property "MPN" ""
 			(at 215.9 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -12000,7 +12000,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 53.6448 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -12033,7 +12033,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B103KB5NNNC"
+		(property "MPN" ""
 			(at 54.61 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -12093,7 +12093,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 47.2948 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -12126,7 +12126,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B103KB5NNNC"
+		(property "MPN" ""
 			(at 48.26 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -12423,7 +12423,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 204.1652 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12456,7 +12456,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM1555C1H331JA01D"
+		(property "MPN" ""
 			(at 203.2 39.37 0)
 			(hide yes)
 			(show_name no)
