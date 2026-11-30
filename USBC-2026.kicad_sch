@@ -1786,6 +1786,281 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "symbol_library:3568"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at -2.54 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "3568"
+				(at -2.54 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "3568:FUSE_3568"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/3568_Keystone_Electronics.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Description" "Auto Fuse Holder, Mini, THM, 1 Fuse, 30Amp, Hi-Temp Nylon, UL94V-0, Brass/Tin | Keystone Electronics 3568"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/3568_Keystone_Electronics.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Keystone Electronics"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "7.37 mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "3568"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "PARTREV" "C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/3568/Keystone/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "Manufacturer Recommendations"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "3568_0_0"
+				(polyline
+					(pts
+						(xy -5.08 0) (xy -3.81 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -3.81 0)
+					(mid -1.905 1.8967)
+					(end 0 0)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 3.81 0)
+					(mid 1.905 -1.8967)
+					(end 0 0)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "symbol_library:AT24C512C-SHM-B"
 			(pin_names
 				(offset 0.254)
@@ -3948,6 +4223,12 @@
 		(uuid "d270c875-fec0-44d0-99fa-640f4d11c66b")
 	)
 	(junction
+		(at 208.28 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "06d792f7-afe8-4b49-8f2a-0c287f1c3296")
+	)
+	(junction
 		(at 167.64 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3982,12 +4263,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1c71b708-9a5e-40b0-a6e7-5f1f3a1c87fe")
-	)
-	(junction
-		(at 229.87 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1e014499-ff63-43c6-8021-62db70901a43")
 	)
 	(junction
 		(at 129.54 57.15)
@@ -4164,12 +4439,6 @@
 		(uuid "91e60fd8-3052-4e17-b0a5-f4a7121f60fc")
 	)
 	(junction
-		(at 214.63 147.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "96f02a23-2e95-4b55-a66d-bcf3c6c2d10b")
-	)
-	(junction
 		(at 35.56 184.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4210,6 +4479,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cc99b990-c2bf-498b-93ee-2d193fec7d0b")
+	)
+	(junction
+		(at 229.87 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d31ff88b-6aab-4a18-8d1c-69592d59f1b9")
 	)
 	(junction
 		(at 173.99 31.75)
@@ -4376,6 +4651,16 @@
 			(type default)
 		)
 		(uuid "045c376c-759b-4401-8c4a-00516941be25")
+	)
+	(wire
+		(pts
+			(xy 223.52 144.78) (xy 229.87 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "076507e8-19c9-44df-8e50-d74b637fe042")
 	)
 	(wire
 		(pts
@@ -4769,16 +5054,6 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 147.32) (xy 226.06 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48bc1d02-96a5-4f8d-ae61-5d1befb36134")
-	)
-	(wire
-		(pts
 			(xy 168.91 20.32) (xy 168.91 31.75)
 		)
 		(stroke
@@ -4996,16 +5271,6 @@
 			(type default)
 		)
 		(uuid "71c3200a-964b-48a6-bb84-a6d75ae33825")
-	)
-	(wire
-		(pts
-			(xy 226.06 144.78) (xy 229.87 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "76b4d462-45f9-4cde-a898-b8fe7f08bda1")
 	)
 	(wire
 		(pts
@@ -5589,16 +5854,6 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 147.32) (xy 226.06 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dea62d52-2593-43c7-be7b-a91645e5ae0f")
-	)
-	(wire
-		(pts
 			(xy 25.4 57.15) (xy 27.94 57.15)
 		)
 		(stroke
@@ -5616,6 +5871,16 @@
 			(type default)
 		)
 		(uuid "e1b2de64-53b8-4660-8e65-9ce847f6e5c9")
+	)
+	(wire
+		(pts
+			(xy 208.28 144.78) (xy 208.28 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2816127-712f-4545-96f8-c2f618b6f4db")
 	)
 	(wire
 		(pts
@@ -5639,7 +5904,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 147.32) (xy 214.63 147.32)
+			(xy 207.01 147.32) (xy 208.28 147.32)
 		)
 		(stroke
 			(width 0)
@@ -7895,7 +8160,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "30a81c42-36ae-4540-8f16-7985e9e2adc2")
 		(property "Reference" "#PWR034"
 			(at 218.44 147.32 0)
@@ -7909,7 +8173,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 218.44 146.05 0)
+			(at 218.186 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9079,7 +9343,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
 			(at 177.4952 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -9112,7 +9376,7 @@
 				)
 			)
 		)
-		(property "MPN" "860010674014"
+		(property "MPN" "EEV107M035A9HAA "
 			(at 176.53 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -10952,6 +11216,179 @@
 		)
 	)
 	(symbol
+		(lib_id "symbol_library:3568")
+		(at 215.9 144.78 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9945b1cf-37ac-4687-be3a-0b4a7dfed262")
+		(property "Reference" "F1"
+			(at 215.9 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3568"
+			(at 215.9 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Library:FUSE_3568"
+			(at 215.9 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/3568_Keystone_Electronics.pdf"
+			(at 215.9 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "Auto Fuse Holder, Mini, THM, 1 Fuse, 30Amp, Hi-Temp Nylon, UL94V-0, Brass/Tin | Keystone Electronics 3568"
+			(at 215.9 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/3568_Keystone_Electronics.pdf"
+			(at 215.9 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Keystone Electronics"
+			(at 215.9 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.37 mm"
+			(at 215.9 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "3568"
+			(at 215.9 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "C"
+			(at 215.9 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/3568/Keystone/view-part/"
+			(at 215.9 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 215.9 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "102ccf90-893f-4665-bb7f-5c1eccc2274e")
+		)
+		(pin "2"
+			(uuid "378d6702-b935-43fe-a83b-77420e3a4690")
+		)
+		(pin "4"
+			(uuid "4673daa7-acbe-4ec2-88a0-bc8b26bd6bd4")
+		)
+		(pin "3"
+			(uuid "600b44da-ffc1-4863-b052-bd8e2d1c3ea5")
+		)
+		(instances
+			(project "USBC-2026"
+				(path "/0c056c42-d02c-4bee-adc4-fcbb18375f33"
+					(reference "F1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 215.9 39.37 0)
 		(unit 1)
@@ -11884,7 +12321,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b75aa5af-46ba-4511-90fc-cc86f5495005")
 		(property "Reference" "#FLG07"
 			(at 216.535 139.7 0)
@@ -11898,7 +12334,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 214.63 139.6999 90)
+			(at 214.376 139.6999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12126,7 +12562,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 214.63 147.32 180)
+		(at 208.28 147.32 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12137,7 +12573,7 @@
 		(fields_autoplaced yes)
 		(uuid "c0f71d24-0fb5-42d4-8e66-a071d4bcfc17")
 		(property "Reference" "#FLG08"
-			(at 214.63 149.225 0)
+			(at 208.28 149.225 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12148,7 +12584,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 214.63 152.4 0)
+			(at 208.28 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12158,7 +12594,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 214.63 147.32 0)
+			(at 208.28 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12169,7 +12605,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 214.63 147.32 0)
+			(at 208.28 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12180,7 +12616,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 214.63 147.32 0)
+			(at 208.28 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13338,7 +13774,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 213.36 147.32 90)
+		(at 207.01 147.32 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13349,7 +13785,7 @@
 		(fields_autoplaced yes)
 		(uuid "dccb33ae-763f-4ae9-a4b8-c6e6b3b66145")
 		(property "Reference" "#PWR08"
-			(at 217.17 147.32 0)
+			(at 210.82 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13360,7 +13796,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 209.55 147.3199 90)
+			(at 203.2 147.3199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13371,7 +13807,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 213.36 147.32 0)
+			(at 207.01 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13382,7 +13818,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 147.32 0)
+			(at 207.01 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13393,7 +13829,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 213.36 147.32 0)
+			(at 207.01 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
