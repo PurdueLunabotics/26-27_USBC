@@ -546,7 +546,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "../USBC_GERB/",
+      "plot": "../USBC_GERB_1130/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -773,7 +773,7 @@
         "uuid": "0c056c42-d02c-4bee-adc4-fcbb18375f33"
       }
     ],
-    "used_designators": "R1-11,#FLG1-9,#FLG12,IC1-3,J1-3,MOSFET1,#PWR1-47,#PWR51-57,L1-2,C1-32,P1,Q1-4,U1-2,H1-2,TP1-6,F1",
+    "used_designators": "R1-11,#FLG1-9,#FLG12,IC1-3,J1-3,MOSFET1,#PWR1-47,#PWR51-57,L1-2,C1-32,P1,Q1-4,U1-3,H1-2,TP1-6,F1",
     "variants": []
   },
   "sheets": [

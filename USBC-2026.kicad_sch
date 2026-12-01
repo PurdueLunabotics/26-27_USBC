@@ -4241,7 +4241,7 @@
 		(uuid "08fb6769-58e1-477c-8d43-b0de14af9277")
 	)
 	(junction
-		(at 113.03 170.18)
+		(at 95.25 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0cd6ea9d-b5a9-48f7-bf4e-4f9afe817c29")
@@ -4361,13 +4361,13 @@
 		(uuid "53037791-7873-48e9-b567-de9cb63df5f7")
 	)
 	(junction
-		(at 119.38 170.18)
+		(at 101.6 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5e56b63b-033e-4f68-b306-7e77b3270480")
 	)
 	(junction
-		(at 119.38 177.8)
+		(at 101.6 184.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "65fed904-2fc6-4a4e-aa02-f4722840d521")
@@ -4553,7 +4553,7 @@
 		(uuid "f888f123-9ec5-4b92-a33d-18cfb89a196d")
 	)
 	(junction
-		(at 125.73 170.18)
+		(at 107.95 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f8dc54ad-b1fe-4b1d-8036-2dfca7a7d758")
@@ -4844,16 +4844,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 166.37) (xy 60.96 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fa70fd6-8e4a-4546-9df6-a20e21100a17")
-	)
-	(wire
-		(pts
 			(xy 173.99 31.75) (xy 175.26 31.75)
 		)
 		(stroke
@@ -4894,7 +4884,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 177.8) (xy 119.38 177.8)
+			(xy 95.25 184.15) (xy 101.6 184.15)
 		)
 		(stroke
 			(width 0)
@@ -4921,16 +4911,6 @@
 			(type default)
 		)
 		(uuid "2f97438e-3385-4dcc-98d1-f0fc75b1f17c")
-	)
-	(wire
-		(pts
-			(xy 60.96 168.91) (xy 52.07 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31adb895-50df-4937-9c27-623723dac94e")
 	)
 	(wire
 		(pts
@@ -5254,16 +5234,6 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 168.91) (xy 52.07 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70cf50d0-60e9-4db1-bb5b-6a1ab586bca4")
-	)
-	(wire
-		(pts
 			(xy 157.48 92.71) (xy 160.02 92.71)
 		)
 		(stroke
@@ -5301,16 +5271,6 @@
 			(type default)
 		)
 		(uuid "7bf71f00-c477-4ea8-b36d-81c7ac3deed8")
-	)
-	(wire
-		(pts
-			(xy 52.07 153.67) (xy 104.14 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7d9860b2-5d7b-4f68-a20f-9b232edcac2d")
 	)
 	(wire
 		(pts
@@ -5381,16 +5341,6 @@
 			(type default)
 		)
 		(uuid "8929537c-b27f-4353-8cf0-3b848b791129")
-	)
-	(wire
-		(pts
-			(xy 104.14 160.02) (xy 104.14 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8c8c6679-df66-4a7b-b2e7-f02afa5ef972")
 	)
 	(wire
 		(pts
@@ -5504,7 +5454,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 170.18) (xy 134.62 170.18)
+			(xy 107.95 176.53) (xy 116.84 176.53)
 		)
 		(stroke
 			(width 0)
@@ -5554,7 +5504,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 170.18) (xy 119.38 170.18)
+			(xy 95.25 176.53) (xy 101.6 176.53)
 		)
 		(stroke
 			(width 0)
@@ -5734,17 +5684,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 170.18) (xy 113.03 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cbe9df95-0172-46a6-9085-2cdf2027c2e7")
-	)
-	(wire
-		(pts
-			(xy 119.38 170.18) (xy 125.73 170.18)
+			(xy 101.6 176.53) (xy 107.95 176.53)
 		)
 		(stroke
 			(width 0)
@@ -5804,16 +5744,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 166.37) (xy 60.96 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d60b699a-17f0-432a-8381-bcd497df0216")
-	)
-	(wire
-		(pts
 			(xy 162.56 31.75) (xy 163.83 31.75)
 		)
 		(stroke
@@ -5831,6 +5761,16 @@
 			(type default)
 		)
 		(uuid "daf88c1c-0791-4bae-b020-62b0fd86def6")
+	)
+	(wire
+		(pts
+			(xy 86.36 176.53) (xy 95.25 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db07a16d-dd30-4146-84f0-06d232267192")
 	)
 	(wire
 		(pts
@@ -6104,7 +6044,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 177.8) (xy 125.73 177.8)
+			(xy 101.6 184.15) (xy 107.95 184.15)
 		)
 		(stroke
 			(width 0)
@@ -6148,7 +6088,7 @@
 	)
 	(global_label "Vsys"
 		(shape input)
-		(at 134.62 170.18 0)
+		(at 116.84 176.53 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6158,7 +6098,7 @@
 		)
 		(uuid "014d2e33-5032-4f80-bd2f-133c15e1c430")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 141.7176 170.18 0)
+			(at 123.9376 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6244,17 +6184,17 @@
 	)
 	(global_label "Gate_Vbus"
 		(shape input)
-		(at 73.66 171.45 0)
+		(at 71.12 184.15 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "1b98c9a4-5191-4aad-99a1-93ae166b08b6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 86.2608 171.45 0)
+			(at 71.12 196.7508 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6262,7 +6202,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -6844,17 +6784,17 @@
 	)
 	(global_label "Gate_Vsys"
 		(shape input)
-		(at 111.76 165.1 0)
+		(at 81.28 184.15 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "ef6f3b47-44e0-4d2e-8332-9ae9ca65af1e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 124.0585 165.1 0)
+			(at 81.28 196.4485 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6862,7 +6802,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -9497,7 +9437,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_NMOS_GDS")
-		(at 68.58 171.45 180)
+		(at 71.12 179.07 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9508,7 +9448,7 @@
 		(fields_autoplaced yes)
 		(uuid "551d6159-02f7-45a2-82b6-c78afd3dd935")
 		(property "Reference" "Q1"
-			(at 62.23 170.1799 0)
+			(at 72.3901 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9519,7 +9459,7 @@
 			)
 		)
 		(property "Value" "IPD90N04S4L04"
-			(at 62.23 172.7199 0)
+			(at 69.8501 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9530,7 +9470,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
-			(at 63.5 173.99 0)
+			(at 68.58 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9541,7 +9481,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 171.45 0)
+			(at 71.12 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9552,7 +9492,7 @@
 			)
 		)
 		(property "Description" "N-MOSFET transistor, gate/drain/source"
-			(at 68.58 171.45 0)
+			(at 71.12 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9563,7 +9503,7 @@
 			)
 		)
 		(property "MPN" "IPD90N04S4L04"
-			(at 68.58 171.45 0)
+			(at 71.12 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10574,7 +10514,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 119.38 177.8 0)
+		(at 101.6 184.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10585,7 +10525,7 @@
 		(fields_autoplaced yes)
 		(uuid "70e93a15-c3e1-405e-9064-94ec3c4bfe50")
 		(property "Reference" "#PWR046"
-			(at 119.38 184.15 0)
+			(at 101.6 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10596,7 +10536,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 119.38 184.15 0)
+			(at 101.6 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10606,7 +10546,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 119.38 177.8 0)
+			(at 101.6 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10617,7 +10557,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 177.8 0)
+			(at 101.6 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10628,7 +10568,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 119.38 177.8 0)
+			(at 101.6 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11121,7 +11061,8 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_NMOS_GDS")
-		(at 106.68 165.1 180)
+		(at 81.28 179.07 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11129,32 +11070,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "93e5e954-8b7f-4fb2-a803-89abc29fa7d6")
 		(property "Reference" "Q2"
-			(at 100.33 163.8299 0)
+			(at 81.28 172.72 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "IPD90N04S4L04"
-			(at 100.33 166.3699 0)
+			(at 81.28 170.18 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
-			(at 101.6 167.64 0)
+			(at 83.82 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11165,7 +11103,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 165.1 0)
+			(at 81.28 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11176,7 +11114,7 @@
 			)
 		)
 		(property "Description" "N-MOSFET transistor, gate/drain/source"
-			(at 106.68 165.1 0)
+			(at 81.28 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11187,7 +11125,7 @@
 			)
 		)
 		(property "MPN" "IPD90N04S4L04"
-			(at 106.68 165.1 0)
+			(at 81.28 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11483,7 +11421,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 125.73 173.99 180)
+		(at 107.95 180.34 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11494,7 +11432,7 @@
 		(fields_autoplaced yes)
 		(uuid "9ec66969-3325-4a80-9618-f852e10b9d65")
 		(property "Reference" "C26"
-			(at 129.54 172.7199 0)
+			(at 111.76 179.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11505,7 +11443,7 @@
 			)
 		)
 		(property "Value" "22u"
-			(at 129.54 175.2599 0)
+			(at 111.76 181.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11516,7 +11454,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
-			(at 124.7648 170.18 0)
+			(at 106.9848 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11527,7 +11465,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 173.99 0)
+			(at 107.95 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11538,7 +11476,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 125.73 173.99 0)
+			(at 107.95 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11549,7 +11487,7 @@
 			)
 		)
 		(property "MPN" "GMK325BJ226MM-P"
-			(at 125.73 173.99 0)
+			(at 107.95 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12890,7 +12828,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 113.03 173.99 180)
+		(at 95.25 180.34 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12901,7 +12839,7 @@
 		(fields_autoplaced yes)
 		(uuid "c75e3c4d-6512-4d25-99d7-51dd6d9291a8")
 		(property "Reference" "C24"
-			(at 116.84 172.7199 0)
+			(at 99.06 179.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12912,7 +12850,7 @@
 			)
 		)
 		(property "Value" "22u"
-			(at 116.84 175.2599 0)
+			(at 99.06 181.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12923,7 +12861,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
-			(at 112.0648 170.18 0)
+			(at 94.2848 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12934,7 +12872,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 173.99 0)
+			(at 95.25 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12945,7 +12883,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 113.03 173.99 0)
+			(at 95.25 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12956,7 +12894,7 @@
 			)
 		)
 		(property "MPN" "GMK325BJ226MM-P"
-			(at 113.03 173.99 0)
+			(at 95.25 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13853,7 +13791,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 119.38 173.99 180)
+		(at 101.6 180.34 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13864,7 +13802,7 @@
 		(fields_autoplaced yes)
 		(uuid "df8cd919-1043-4ebf-87ba-11d64d764537")
 		(property "Reference" "C25"
-			(at 123.19 172.7199 0)
+			(at 105.41 179.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13875,7 +13813,7 @@
 			)
 		)
 		(property "Value" "22u"
-			(at 123.19 175.2599 0)
+			(at 105.41 181.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13886,7 +13824,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
-			(at 118.4148 170.18 0)
+			(at 100.6348 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13897,7 +13835,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 173.99 0)
+			(at 101.6 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13908,7 +13846,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 119.38 173.99 0)
+			(at 101.6 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13919,7 +13857,7 @@
 			)
 		)
 		(property "MPN" "GMK325BJ226MM-P"
-			(at 119.38 173.99 0)
+			(at 101.6 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
