@@ -9437,7 +9437,8 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_NMOS_GDS")
-		(at 71.12 179.07 90)
+		(at 71.12 179.07 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9445,10 +9446,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "551d6159-02f7-45a2-82b6-c78afd3dd935")
 		(property "Reference" "Q1"
-			(at 72.3901 172.72 0)
+			(at 69.8499 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9459,7 +9459,7 @@
 			)
 		)
 		(property "Value" "IPD90N04S4L04"
-			(at 69.8501 172.72 0)
+			(at 72.3899 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9470,7 +9470,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
-			(at 68.58 173.99 0)
+			(at 73.66 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11061,8 +11061,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_NMOS_GDS")
-		(at 81.28 179.07 270)
-		(mirror x)
+		(at 81.28 179.07 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11092,7 +11091,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
-			(at 83.82 173.99 0)
+			(at 78.74 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

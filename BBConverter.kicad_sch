@@ -3151,7 +3151,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1e080c9a-abd7-41d4-a7c9-84f7eaf81a23")
 		(property "Reference" "Q4"
 			(at 128.27 39.37 90)
@@ -3164,7 +3163,7 @@
 			)
 		)
 		(property "Value" "IPD90N04S4L04"
-			(at 128.27 41.91 90)
+			(at 128.27 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
